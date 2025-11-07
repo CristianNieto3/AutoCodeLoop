@@ -59,10 +59,3 @@ At first the project contains stubs for agents and utilities so you can run a de
 3. Add a SpecAgent and CoderAgent stubs and wire `main.py` to run the stubbed loop.
 4. Replace stubs with model-backed agents and add prompt/versioning logs.
 
-## Is this resume-worthy?
-
-Yes — with a clear README, tests, and a short demo, this project can showcase system design, automation, safe execution, and LLM orchestration. Emphasize what you implemented (runner, agent orchestration, safety measures) and include a short GIF or recorded demo of the loop running successfully.
-
----
-
-If you want, I can now implement `utils/file_utils.py` and add a small unit test for it as the next ticket.
